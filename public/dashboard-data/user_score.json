@@ -1,0 +1,352 @@
+[
+  {
+    "createdwhen": "2025-06-07T05:54:59.999Z",
+    "touchedwhen": "2025-06-08T09:57:00.000Z",
+    "user_id": 1,
+    "document_guid": "doc-3225",
+    "score": 17
+  },
+  {
+    "createdwhen": "2025-06-08T20:57:59.999Z",
+    "touchedwhen": "2025-06-08T14:14:00.000Z",
+    "user_id": 2,
+    "document_guid": "doc-2043",
+    "score": 40
+  },
+  {
+    "createdwhen": "2025-06-09T09:31:00.000Z",
+    "touchedwhen": "2025-06-09T01:58:59.999Z",
+    "user_id": 3,
+    "document_guid": "doc-7424",
+    "score": 83
+  },
+  {
+    "createdwhen": "2025-06-08T21:31:00.000Z",
+    "touchedwhen": "2025-06-11T02:22:00.000Z",
+    "user_id": 4,
+    "document_guid": "doc-8987",
+    "score": 16
+  },
+  {
+    "createdwhen": "2025-06-07T08:41:00.000Z",
+    "touchedwhen": "2025-06-11T02:03:59.999Z",
+    "user_id": 5,
+    "document_guid": "doc-9725",
+    "score": 53
+  },
+  {
+    "createdwhen": "2025-06-10T04:20:59.999Z",
+    "touchedwhen": "2025-06-07T10:08:59.999Z",
+    "user_id": 6,
+    "document_guid": "doc-2484",
+    "score": 83
+  },
+  {
+    "createdwhen": "2025-06-08T07:51:00.000Z",
+    "touchedwhen": "2025-06-07T07:42:00.000Z",
+    "user_id": 7,
+    "document_guid": "doc-6283",
+    "score": 67
+  },
+  {
+    "createdwhen": "2025-06-09T00:53:59.999Z",
+    "touchedwhen": "2025-06-07T12:52:00.000Z",
+    "user_id": 8,
+    "document_guid": "doc-7968",
+    "score": 87
+  },
+  {
+    "createdwhen": "2025-06-10T13:13:59.999Z",
+    "touchedwhen": "2025-06-10T22:24:00.000Z",
+    "user_id": 9,
+    "document_guid": "doc-3485",
+    "score": 65
+  },
+  {
+    "createdwhen": "2025-06-08T23:27:00.000Z",
+    "touchedwhen": "2025-06-09T00:11:00.000Z",
+    "user_id": 10,
+    "document_guid": "doc-2576",
+    "score": 25
+  },
+  {
+    "createdwhen": "2025-06-10T22:47:00.000Z",
+    "touchedwhen": "2025-06-07T02:33:00.000Z",
+    "user_id": 11,
+    "document_guid": "doc-4672",
+    "score": 3
+  },
+  {
+    "createdwhen": "2025-06-08T20:56:00.000Z",
+    "touchedwhen": "2025-06-06T09:21:00.000Z",
+    "user_id": 12,
+    "document_guid": "doc-8758",
+    "score": 46
+  },
+  {
+    "createdwhen": "2025-06-08T23:54:59.999Z",
+    "touchedwhen": "2025-06-06T21:49:59.999Z",
+    "user_id": 13,
+    "document_guid": "doc-8652",
+    "score": 12
+  },
+  {
+    "createdwhen": "2025-06-11T02:59:00.000Z",
+    "touchedwhen": "2025-06-11T00:18:00.000Z",
+    "user_id": 14,
+    "document_guid": "doc-2434",
+    "score": 95
+  },
+  {
+    "createdwhen": "2025-06-08T19:37:00.000Z",
+    "touchedwhen": "2025-06-07T17:57:00.000Z",
+    "user_id": 15,
+    "document_guid": "doc-8787",
+    "score": 71
+  },
+  {
+    "createdwhen": "2025-06-10T22:31:00.000Z",
+    "touchedwhen": "2025-06-09T04:17:00.000Z",
+    "user_id": 16,
+    "document_guid": "doc-9527",
+    "score": 72
+  },
+  {
+    "createdwhen": "2025-06-07T10:08:00.000Z",
+    "touchedwhen": "2025-06-10T11:31:00.000Z",
+    "user_id": 17,
+    "document_guid": "doc-6922",
+    "score": 44
+  },
+  {
+    "createdwhen": "2025-06-09T04:27:00.000Z",
+    "touchedwhen": "2025-06-08T10:10:00.000Z",
+    "user_id": 18,
+    "document_guid": "doc-4323",
+    "score": 53
+  },
+  {
+    "createdwhen": "2025-06-09T20:54:00.000Z",
+    "touchedwhen": "2025-06-10T00:37:00.000Z",
+    "user_id": 19,
+    "document_guid": "doc-7296",
+    "score": 48
+  },
+  {
+    "createdwhen": "2025-06-07T23:22:00.000Z",
+    "touchedwhen": "2025-06-10T21:31:00.000Z",
+    "user_id": 20,
+    "document_guid": "doc-4978",
+    "score": 28
+  },
+  {
+    "createdwhen": "2025-06-07T07:58:00.000Z",
+    "touchedwhen": "2025-06-09T22:41:00.000Z",
+    "user_id": 21,
+    "document_guid": "doc-2455",
+    "score": 19
+  },
+  {
+    "createdwhen": "2025-06-09T02:05:59.999Z",
+    "touchedwhen": "2025-06-10T22:41:00.000Z",
+    "user_id": 22,
+    "document_guid": "doc-1789",
+    "score": 21
+  },
+  {
+    "createdwhen": "2025-06-10T19:04:00.000Z",
+    "touchedwhen": "2025-06-07T06:10:00.000Z",
+    "user_id": 23,
+    "document_guid": "doc-4763",
+    "score": 93
+  },
+  {
+    "createdwhen": "2025-06-09T07:01:00.000Z",
+    "touchedwhen": "2025-06-10T21:04:00.000Z",
+    "user_id": 24,
+    "document_guid": "doc-9512",
+    "score": 7
+  },
+  {
+    "createdwhen": "2025-06-10T05:15:00.000Z",
+    "touchedwhen": "2025-06-09T13:17:59.999Z",
+    "user_id": 25,
+    "document_guid": "doc-2647",
+    "score": 34
+  },
+  {
+    "createdwhen": "2025-06-10T17:22:00.000Z",
+    "touchedwhen": "2025-06-08T01:24:59.999Z",
+    "user_id": 26,
+    "document_guid": "doc-4427",
+    "score": 83
+  },
+  {
+    "createdwhen": "2025-06-06T19:08:00.000Z",
+    "touchedwhen": "2025-06-07T21:07:00.000Z",
+    "user_id": 27,
+    "document_guid": "doc-6519",
+    "score": 53
+  },
+  {
+    "createdwhen": "2025-06-06T07:01:00.000Z",
+    "touchedwhen": "2025-06-11T03:26:00.000Z",
+    "user_id": 28,
+    "document_guid": "doc-5346",
+    "score": 100
+  },
+  {
+    "createdwhen": "2025-06-08T14:40:00.000Z",
+    "touchedwhen": "2025-06-07T11:38:00.000Z",
+    "user_id": 29,
+    "document_guid": "doc-8204",
+    "score": 57
+  },
+  {
+    "createdwhen": "2025-06-06T19:41:00.000Z",
+    "touchedwhen": "2025-06-08T20:01:00.000Z",
+    "user_id": 30,
+    "document_guid": "doc-4555",
+    "score": 38
+  },
+  {
+    "createdwhen": "2025-06-09T21:33:59.999Z",
+    "touchedwhen": "2025-06-10T17:34:00.000Z",
+    "user_id": 31,
+    "document_guid": "doc-1867",
+    "score": 70
+  },
+  {
+    "createdwhen": "2025-06-06T09:41:00.000Z",
+    "touchedwhen": "2025-06-11T02:42:00.000Z",
+    "user_id": 32,
+    "document_guid": "doc-3323",
+    "score": 89
+  },
+  {
+    "createdwhen": "2025-06-08T19:23:00.000Z",
+    "touchedwhen": "2025-06-06T12:59:00.000Z",
+    "user_id": 33,
+    "document_guid": "doc-1154",
+    "score": 52
+  },
+  {
+    "createdwhen": "2025-06-11T00:53:00.000Z",
+    "touchedwhen": "2025-06-10T08:23:00.000Z",
+    "user_id": 34,
+    "document_guid": "doc-5980",
+    "score": 93
+  },
+  {
+    "createdwhen": "2025-06-08T06:35:00.000Z",
+    "touchedwhen": "2025-06-10T01:42:00.000Z",
+    "user_id": 35,
+    "document_guid": "doc-6720",
+    "score": 51
+  },
+  {
+    "createdwhen": "2025-06-07T19:55:00.000Z",
+    "touchedwhen": "2025-06-10T02:59:00.000Z",
+    "user_id": 36,
+    "document_guid": "doc-6428",
+    "score": 100
+  },
+  {
+    "createdwhen": "2025-06-06T18:41:00.000Z",
+    "touchedwhen": "2025-06-08T07:38:59.999Z",
+    "user_id": 37,
+    "document_guid": "doc-1117",
+    "score": 65
+  },
+  {
+    "createdwhen": "2025-06-07T07:27:00.000Z",
+    "touchedwhen": "2025-06-10T06:06:00.000Z",
+    "user_id": 38,
+    "document_guid": "doc-7634",
+    "score": 29
+  },
+  {
+    "createdwhen": "2025-06-08T15:23:00.000Z",
+    "touchedwhen": "2025-06-06T06:11:00.000Z",
+    "user_id": 39,
+    "document_guid": "doc-7591",
+    "score": 7
+  },
+  {
+    "createdwhen": "2025-06-10T11:07:00.000Z",
+    "touchedwhen": "2025-06-06T21:48:00.000Z",
+    "user_id": 40,
+    "document_guid": "doc-2680",
+    "score": 7
+  },
+  {
+    "createdwhen": "2025-06-07T06:15:00.000Z",
+    "touchedwhen": "2025-06-09T08:36:00.000Z",
+    "user_id": 41,
+    "document_guid": "doc-7183",
+    "score": 27
+  },
+  {
+    "createdwhen": "2025-06-10T09:11:00.000Z",
+    "touchedwhen": "2025-06-06T21:06:00.000Z",
+    "user_id": 42,
+    "document_guid": "doc-4791",
+    "score": 1
+  },
+  {
+    "createdwhen": "2025-06-07T20:09:00.000Z",
+    "touchedwhen": "2025-06-08T06:53:59.999Z",
+    "user_id": 43,
+    "document_guid": "doc-4919",
+    "score": 43
+  },
+  {
+    "createdwhen": "2025-06-06T09:33:59.999Z",
+    "touchedwhen": "2025-06-10T06:32:00.000Z",
+    "user_id": 44,
+    "document_guid": "doc-4048",
+    "score": 73
+  },
+  {
+    "createdwhen": "2025-06-07T22:33:00.000Z",
+    "touchedwhen": "2025-06-06T13:47:00.000Z",
+    "user_id": 45,
+    "document_guid": "doc-9716",
+    "score": 5
+  },
+  {
+    "createdwhen": "2025-06-06T12:19:59.999Z",
+    "touchedwhen": "2025-06-06T08:12:59.999Z",
+    "user_id": 46,
+    "document_guid": "doc-8751",
+    "score": 2
+  },
+  {
+    "createdwhen": "2025-06-10T12:51:00.000Z",
+    "touchedwhen": "2025-06-08T15:08:00.000Z",
+    "user_id": 47,
+    "document_guid": "doc-5754",
+    "score": 13
+  },
+  {
+    "createdwhen": "2025-06-06T18:48:00.000Z",
+    "touchedwhen": "2025-06-09T10:49:00.000Z",
+    "user_id": 48,
+    "document_guid": "doc-9486",
+    "score": 7
+  },
+  {
+    "createdwhen": "2025-06-09T21:19:59.999Z",
+    "touchedwhen": "2025-06-10T07:36:00.000Z",
+    "user_id": 49,
+    "document_guid": "doc-9757",
+    "score": 41
+  },
+  {
+    "createdwhen": "2025-06-11T03:08:59.999Z",
+    "touchedwhen": "2025-06-09T19:20:00.000Z",
+    "user_id": 50,
+    "document_guid": "doc-6557",
+    "score": 90
+  }
+]

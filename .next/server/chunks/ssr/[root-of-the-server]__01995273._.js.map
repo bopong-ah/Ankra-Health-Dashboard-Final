@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 5, "column": 0}, "map": {"version":3,"sources":["file:///C:/Ankra/ankra-health-app-final/src/pages/index.tsx"],"sourcesContent":["import { useEffect } from 'react';\nimport { useRouter } from 'next/router';\n\nexport default function Home() {\n  const router = useRouter();\n  \n  useEffect(() => {\n    router.replace('/employer');\n  }, [router]);\n  \n  return null;\n}\n"],"names":[],"mappings":";;;AAAA;AACA;;;AAEe,SAAS;IACtB,MAAM,SAAS,CAAA,GAAA,uHAAA,CAAA,YAAS,AAAD;IAEvB,CAAA,GAAA,mGAAA,CAAA,YAAS,AAAD,EAAE;QACR,OAAO,OAAO,CAAC;IACjB,GAAG;QAAC;KAAO;IAEX,OAAO;AACT","debugId":null}}]
+}

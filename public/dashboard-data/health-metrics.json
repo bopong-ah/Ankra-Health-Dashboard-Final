@@ -1,0 +1,779 @@
+{
+  "biometricTrends": {
+    "total_cholesterol": {
+      "average": 135.58079999999995,
+      "min": 2.53,
+      "max": 249.76,
+      "count": 100
+    },
+    "glucose": {
+      "average": 124.94260000000004,
+      "min": 2.43,
+      "max": 249.1,
+      "count": 100
+    },
+    "hemoglobin_a1c": {
+      "average": 131.87220000000002,
+      "min": 1.54,
+      "max": 244.54,
+      "count": 100
+    }
+  },
+  "riskFactors": {
+    "smoking_status": {
+      "Never": 55,
+      "Former smoker": 56,
+      "Current smoker": 62
+    },
+    "alcohol_frequency": {
+      "Never": 35,
+      "Frequently": 55,
+      "Occasionally": 41,
+      "Daily": 42
+    },
+    "stress_level": {
+      "High": 49,
+      "Low": 55,
+      "Moderate": 69
+    },
+    "sleep_quality": {
+      "Very good": 65,
+      "Poor": 50,
+      "Fair": 58
+    }
+  },
+  "labValueRanges": {
+    "total_cholesterol": {
+      "min": 2.53,
+      "max": 249.76,
+      "avg": 135.58079999999995,
+      "median": 147.51999999999998
+    },
+    "hdl": {
+      "min": 1.74,
+      "max": 244.09,
+      "avg": 115.88320000000002,
+      "median": 106.72999999999999
+    },
+    "ldl": {
+      "min": 3.36,
+      "max": 249.73,
+      "avg": 129.51409999999998,
+      "median": 136.39
+    },
+    "glucose": {
+      "min": 2.43,
+      "max": 249.1,
+      "avg": 124.94260000000004,
+      "median": 119.47999999999999
+    },
+    "hemoglobin_a1c": {
+      "min": 1.54,
+      "max": 244.54,
+      "avg": 131.87220000000002,
+      "median": 136.735
+    }
+  },
+  "timeSeriesData": {
+    "1": [
+      {
+        "date": "2025-06-06T15:46:00.000Z",
+        "cholesterol": 2.53,
+        "glucose": 11.82,
+        "hemoglobin_a1c": 226.14
+      },
+      {
+        "date": "2025-06-07T06:15:00.000Z",
+        "cholesterol": 202.25,
+        "glucose": 41.6,
+        "hemoglobin_a1c": 137.49
+      }
+    ],
+    "2": [
+      {
+        "date": "2025-06-07T18:32:59.999Z",
+        "cholesterol": 202.2,
+        "glucose": 49.83,
+        "hemoglobin_a1c": 209.37
+      },
+      {
+        "date": "2025-06-09T22:02:00.000Z",
+        "cholesterol": 131.62,
+        "glucose": 136.64,
+        "hemoglobin_a1c": 66.34
+      }
+    ],
+    "3": [
+      {
+        "date": "2025-06-09T06:46:59.999Z",
+        "cholesterol": 106.92,
+        "glucose": 205.94,
+        "hemoglobin_a1c": 36.6
+      },
+      {
+        "date": "2025-06-11T02:30:00.000Z",
+        "cholesterol": 121.98,
+        "glucose": 147.79,
+        "hemoglobin_a1c": 1.54
+      }
+    ],
+    "4": [
+      {
+        "date": "2025-06-06T10:29:00.000Z",
+        "cholesterol": 125.32,
+        "glucose": 209.1,
+        "hemoglobin_a1c": 10.38
+      },
+      {
+        "date": "2025-06-06T22:38:00.000Z",
+        "cholesterol": 124.54,
+        "glucose": 118.83,
+        "hemoglobin_a1c": 24.27
+      }
+    ],
+    "5": [
+      {
+        "date": "2025-06-09T13:52:00.000Z",
+        "cholesterol": 50.4,
+        "glucose": 16.03,
+        "hemoglobin_a1c": 157.06
+      },
+      {
+        "date": "2025-06-10T03:46:00.000Z",
+        "cholesterol": 156.5,
+        "glucose": 49.95,
+        "hemoglobin_a1c": 183.18
+      }
+    ],
+    "6": [
+      {
+        "date": "2025-06-09T03:28:00.000Z",
+        "cholesterol": 4.93,
+        "glucose": 56.57,
+        "hemoglobin_a1c": 225.01
+      },
+      {
+        "date": "2025-06-10T00:57:00.000Z",
+        "cholesterol": 70.54,
+        "glucose": 179.23,
+        "hemoglobin_a1c": 149.7
+      }
+    ],
+    "7": [
+      {
+        "date": "2025-06-06T22:08:59.999Z",
+        "cholesterol": 233.55,
+        "glucose": 117.69,
+        "hemoglobin_a1c": 241.07
+      },
+      {
+        "date": "2025-06-08T13:31:59.999Z",
+        "cholesterol": 247.48,
+        "glucose": 206.91,
+        "hemoglobin_a1c": 120.36
+      }
+    ],
+    "8": [
+      {
+        "date": "2025-06-10T05:42:00.000Z",
+        "cholesterol": 131.47,
+        "glucose": 23.65,
+        "hemoglobin_a1c": 210.01
+      },
+      {
+        "date": "2025-06-10T11:16:59.999Z",
+        "cholesterol": 52.01,
+        "glucose": 3.44,
+        "hemoglobin_a1c": 189.95
+      }
+    ],
+    "9": [
+      {
+        "date": "2025-06-09T23:31:00.000Z",
+        "cholesterol": 181.47,
+        "glucose": 123.82,
+        "hemoglobin_a1c": 216.62
+      },
+      {
+        "date": "2025-06-10T02:19:00.000Z",
+        "cholesterol": 12.99,
+        "glucose": 160.76,
+        "hemoglobin_a1c": 6.73
+      }
+    ],
+    "10": [
+      {
+        "date": "2025-06-06T14:34:59.999Z",
+        "cholesterol": 226.27,
+        "glucose": 219.21,
+        "hemoglobin_a1c": 223.57
+      },
+      {
+        "date": "2025-06-08T17:43:00.000Z",
+        "cholesterol": 166.04,
+        "glucose": 46.14,
+        "hemoglobin_a1c": 19.5
+      }
+    ],
+    "11": [
+      {
+        "date": "2025-06-08T00:19:59.999Z",
+        "cholesterol": 58,
+        "glucose": 60.57,
+        "hemoglobin_a1c": 159.66
+      },
+      {
+        "date": "2025-06-08T11:54:00.000Z",
+        "cholesterol": 21.35,
+        "glucose": 191.06,
+        "hemoglobin_a1c": 138.37
+      }
+    ],
+    "12": [
+      {
+        "date": "2025-06-06T17:50:00.000Z",
+        "cholesterol": 20.97,
+        "glucose": 53.98,
+        "hemoglobin_a1c": 44.21
+      },
+      {
+        "date": "2025-06-08T22:53:59.999Z",
+        "cholesterol": 225.59,
+        "glucose": 99.49,
+        "hemoglobin_a1c": 244.54
+      }
+    ],
+    "13": [
+      {
+        "date": "2025-06-06T18:29:59.999Z",
+        "cholesterol": 247.95,
+        "glucose": 57.59,
+        "hemoglobin_a1c": 234.51
+      },
+      {
+        "date": "2025-06-10T04:49:59.999Z",
+        "cholesterol": 231.71,
+        "glucose": 223.39,
+        "hemoglobin_a1c": 98.97
+      }
+    ],
+    "14": [
+      {
+        "date": "2025-06-07T09:11:00.000Z",
+        "cholesterol": 150.56,
+        "glucose": 246.68,
+        "hemoglobin_a1c": 241.69
+      },
+      {
+        "date": "2025-06-09T22:24:59.999Z",
+        "cholesterol": 184.87,
+        "glucose": 228.31,
+        "hemoglobin_a1c": 86.12
+      }
+    ],
+    "15": [
+      {
+        "date": "2025-06-08T09:32:00.000Z",
+        "cholesterol": 83.08,
+        "glucose": 5.06,
+        "hemoglobin_a1c": 113.17
+      },
+      {
+        "date": "2025-06-09T06:22:00.000Z",
+        "cholesterol": 230.37,
+        "glucose": 32.88,
+        "hemoglobin_a1c": 72.39
+      }
+    ],
+    "16": [
+      {
+        "date": "2025-06-06T21:39:00.000Z",
+        "cholesterol": 92.91,
+        "glucose": 41.68,
+        "hemoglobin_a1c": 163.02
+      },
+      {
+        "date": "2025-06-10T20:32:00.000Z",
+        "cholesterol": 156.26,
+        "glucose": 134.82,
+        "hemoglobin_a1c": 75.69
+      }
+    ],
+    "17": [
+      {
+        "date": "2025-06-06T04:04:59.999Z",
+        "cholesterol": 199.71,
+        "glucose": 213.01,
+        "hemoglobin_a1c": 213.8
+      },
+      {
+        "date": "2025-06-11T01:34:59.999Z",
+        "cholesterol": 123.74,
+        "glucose": 212.19,
+        "hemoglobin_a1c": 75.09
+      }
+    ],
+    "18": [
+      {
+        "date": "2025-06-06T22:01:00.000Z",
+        "cholesterol": 155,
+        "glucose": 80.78,
+        "hemoglobin_a1c": 66.86
+      },
+      {
+        "date": "2025-06-07T12:44:00.000Z",
+        "cholesterol": 153.56,
+        "glucose": 120.13,
+        "hemoglobin_a1c": 6.7
+      }
+    ],
+    "19": [
+      {
+        "date": "2025-06-10T07:38:59.999Z",
+        "cholesterol": 128.48,
+        "glucose": 82.12,
+        "hemoglobin_a1c": 57.9
+      },
+      {
+        "date": "2025-06-10T18:49:00.000Z",
+        "cholesterol": 6.59,
+        "glucose": 24.38,
+        "hemoglobin_a1c": 87.17
+      }
+    ],
+    "20": [
+      {
+        "date": "2025-06-08T08:11:00.000Z",
+        "cholesterol": 131.25,
+        "glucose": 10.95,
+        "hemoglobin_a1c": 79.2
+      },
+      {
+        "date": "2025-06-09T15:39:59.999Z",
+        "cholesterol": 8.85,
+        "glucose": 69.51,
+        "hemoglobin_a1c": 67.66
+      }
+    ],
+    "21": [
+      {
+        "date": "2025-06-08T05:05:59.999Z",
+        "cholesterol": 180.89,
+        "glucose": 4.12,
+        "hemoglobin_a1c": 119.86
+      },
+      {
+        "date": "2025-06-10T01:42:00.000Z",
+        "cholesterol": 89.13,
+        "glucose": 74.06,
+        "hemoglobin_a1c": 153.12
+      }
+    ],
+    "22": [
+      {
+        "date": "2025-06-08T02:27:00.000Z",
+        "cholesterol": 123.17,
+        "glucose": 188.71,
+        "hemoglobin_a1c": 218.5
+      },
+      {
+        "date": "2025-06-10T07:38:00.000Z",
+        "cholesterol": 65.98,
+        "glucose": 150.54,
+        "hemoglobin_a1c": 18.06
+      }
+    ],
+    "23": [
+      {
+        "date": "2025-06-07T18:56:00.000Z",
+        "cholesterol": 174.31,
+        "glucose": 140.86,
+        "hemoglobin_a1c": 206.98
+      },
+      {
+        "date": "2025-06-10T10:59:59.999Z",
+        "cholesterol": 161.44,
+        "glucose": 62.79,
+        "hemoglobin_a1c": 139.18
+      }
+    ],
+    "24": [
+      {
+        "date": "2025-06-10T05:46:00.000Z",
+        "cholesterol": 49.46,
+        "glucose": 247.06,
+        "hemoglobin_a1c": 87.74
+      },
+      {
+        "date": "2025-06-10T21:10:00.000Z",
+        "cholesterol": 228.43,
+        "glucose": 73.1,
+        "hemoglobin_a1c": 235.91
+      }
+    ],
+    "25": [
+      {
+        "date": "2025-06-07T05:12:59.999Z",
+        "cholesterol": 29.25,
+        "glucose": 229.23,
+        "hemoglobin_a1c": 173.59
+      },
+      {
+        "date": "2025-06-08T04:01:00.000Z",
+        "cholesterol": 135.42,
+        "glucose": 126.44,
+        "hemoglobin_a1c": 115.99
+      }
+    ],
+    "26": [
+      {
+        "date": "2025-06-08T23:56:00.000Z",
+        "cholesterol": 238.47,
+        "glucose": 90.23,
+        "hemoglobin_a1c": 176.95
+      },
+      {
+        "date": "2025-06-11T01:49:59.999Z",
+        "cholesterol": 242.8,
+        "glucose": 96.92,
+        "hemoglobin_a1c": 138.17
+      }
+    ],
+    "27": [
+      {
+        "date": "2025-06-06T04:45:00.000Z",
+        "cholesterol": 247.83,
+        "glucose": 76.5,
+        "hemoglobin_a1c": 189.24
+      },
+      {
+        "date": "2025-06-09T06:53:00.000Z",
+        "cholesterol": 15.35,
+        "glucose": 51.9,
+        "hemoglobin_a1c": 225.53
+      }
+    ],
+    "28": [
+      {
+        "date": "2025-06-06T23:15:00.000Z",
+        "cholesterol": 175.36,
+        "glucose": 151.77,
+        "hemoglobin_a1c": 238.05
+      },
+      {
+        "date": "2025-06-09T21:55:00.000Z",
+        "cholesterol": 113.89,
+        "glucose": 2.43,
+        "hemoglobin_a1c": 30.71
+      }
+    ],
+    "29": [
+      {
+        "date": "2025-06-09T12:41:00.000Z",
+        "cholesterol": 194.19,
+        "glucose": 117.74,
+        "hemoglobin_a1c": 233.58
+      },
+      {
+        "date": "2025-06-10T07:17:00.000Z",
+        "cholesterol": 249.76,
+        "glucose": 111.52,
+        "hemoglobin_a1c": 141.77
+      }
+    ],
+    "30": [
+      {
+        "date": "2025-06-08T02:12:00.000Z",
+        "cholesterol": 101.44,
+        "glucose": 249.06,
+        "hemoglobin_a1c": 51.66
+      },
+      {
+        "date": "2025-06-10T23:36:00.000Z",
+        "cholesterol": 33.34,
+        "glucose": 97.49,
+        "hemoglobin_a1c": 128.93
+      }
+    ],
+    "31": [
+      {
+        "date": "2025-06-09T15:27:00.000Z",
+        "cholesterol": 187.79,
+        "glucose": 235.61,
+        "hemoglobin_a1c": 21.47
+      },
+      {
+        "date": "2025-06-10T00:11:00.000Z",
+        "cholesterol": 77.61,
+        "glucose": 186.63,
+        "hemoglobin_a1c": 188.94
+      }
+    ],
+    "32": [
+      {
+        "date": "2025-06-06T12:56:00.000Z",
+        "cholesterol": 186.71,
+        "glucose": 160.77,
+        "hemoglobin_a1c": 202.79
+      },
+      {
+        "date": "2025-06-09T10:04:00.000Z",
+        "cholesterol": 161.19,
+        "glucose": 95.44,
+        "hemoglobin_a1c": 200.45
+      }
+    ],
+    "33": [
+      {
+        "date": "2025-06-08T13:27:00.000Z",
+        "cholesterol": 8.81,
+        "glucose": 3.67,
+        "hemoglobin_a1c": 67.86
+      },
+      {
+        "date": "2025-06-10T17:42:00.000Z",
+        "cholesterol": 36.58,
+        "glucose": 151.77,
+        "hemoglobin_a1c": 50.45
+      }
+    ],
+    "34": [
+      {
+        "date": "2025-06-06T07:31:00.000Z",
+        "cholesterol": 223.1,
+        "glucose": 247.49,
+        "hemoglobin_a1c": 136.09
+      },
+      {
+        "date": "2025-06-06T23:02:00.000Z",
+        "cholesterol": 116.89,
+        "glucose": 212.45,
+        "hemoglobin_a1c": 136.48
+      }
+    ],
+    "35": [
+      {
+        "date": "2025-06-08T01:58:00.000Z",
+        "cholesterol": 33.38,
+        "glucose": 246.76,
+        "hemoglobin_a1c": 240.94
+      },
+      {
+        "date": "2025-06-08T08:48:59.999Z",
+        "cholesterol": 232.03,
+        "glucose": 77.69,
+        "hemoglobin_a1c": 185.84
+      }
+    ],
+    "36": [
+      {
+        "date": "2025-06-06T11:59:00.000Z",
+        "cholesterol": 86.64,
+        "glucose": 27.26,
+        "hemoglobin_a1c": 82.82
+      },
+      {
+        "date": "2025-06-07T10:34:00.000Z",
+        "cholesterol": 205.96,
+        "glucose": 225.32,
+        "hemoglobin_a1c": 97.44
+      }
+    ],
+    "37": [
+      {
+        "date": "2025-06-06T08:44:59.999Z",
+        "cholesterol": 183.18,
+        "glucose": 240.13,
+        "hemoglobin_a1c": 188.51
+      },
+      {
+        "date": "2025-06-09T16:18:59.999Z",
+        "cholesterol": 112.61,
+        "glucose": 176.42,
+        "hemoglobin_a1c": 110.76
+      }
+    ],
+    "38": [
+      {
+        "date": "2025-06-06T17:27:00.000Z",
+        "cholesterol": 138.61,
+        "glucose": 56.46,
+        "hemoglobin_a1c": 84.49
+      },
+      {
+        "date": "2025-06-08T22:41:00.000Z",
+        "cholesterol": 186.09,
+        "glucose": 124.03,
+        "hemoglobin_a1c": 149.3
+      }
+    ],
+    "39": [
+      {
+        "date": "2025-06-08T08:12:00.000Z",
+        "cholesterol": 177.48,
+        "glucose": 133.92,
+        "hemoglobin_a1c": 23.89
+      },
+      {
+        "date": "2025-06-08T21:38:00.000Z",
+        "cholesterol": 200.22,
+        "glucose": 105.8,
+        "hemoglobin_a1c": 43.78
+      }
+    ],
+    "40": [
+      {
+        "date": "2025-06-10T02:32:00.000Z",
+        "cholesterol": 30.79,
+        "glucose": 142.29,
+        "hemoglobin_a1c": 127.06
+      },
+      {
+        "date": "2025-06-10T15:00:00.000Z",
+        "cholesterol": 28.22,
+        "glucose": 131.21,
+        "hemoglobin_a1c": 143.69
+      }
+    ],
+    "41": [
+      {
+        "date": "2025-06-08T00:35:00.000Z",
+        "cholesterol": 171.13,
+        "glucose": 16.64,
+        "hemoglobin_a1c": 162.32
+      },
+      {
+        "date": "2025-06-09T06:39:00.000Z",
+        "cholesterol": 46.56,
+        "glucose": 210.14,
+        "hemoglobin_a1c": 139.57
+      }
+    ],
+    "42": [
+      {
+        "date": "2025-06-09T10:29:00.000Z",
+        "cholesterol": 144.48,
+        "glucose": 157.91,
+        "hemoglobin_a1c": 167.28
+      },
+      {
+        "date": "2025-06-10T04:51:00.000Z",
+        "cholesterol": 122.73,
+        "glucose": 72.45,
+        "hemoglobin_a1c": 100.84
+      }
+    ],
+    "43": [
+      {
+        "date": "2025-06-06T21:42:00.000Z",
+        "cholesterol": 201.35,
+        "glucose": 229.12,
+        "hemoglobin_a1c": 173.95
+      },
+      {
+        "date": "2025-06-08T05:14:00.000Z",
+        "cholesterol": 196.88,
+        "glucose": 242.28,
+        "hemoglobin_a1c": 240.61
+      }
+    ],
+    "44": [
+      {
+        "date": "2025-06-06T07:29:00.000Z",
+        "cholesterol": 133.26,
+        "glucose": 88.57,
+        "hemoglobin_a1c": 225.68
+      },
+      {
+        "date": "2025-06-10T03:53:59.999Z",
+        "cholesterol": 241.28,
+        "glucose": 124.11,
+        "hemoglobin_a1c": 136.14
+      }
+    ],
+    "45": [
+      {
+        "date": "2025-06-06T15:38:00.000Z",
+        "cholesterol": 62.98,
+        "glucose": 198.54,
+        "hemoglobin_a1c": 179.11
+      },
+      {
+        "date": "2025-06-08T16:56:00.000Z",
+        "cholesterol": 188.61,
+        "glucose": 249.1,
+        "hemoglobin_a1c": 228.69
+      }
+    ],
+    "46": [
+      {
+        "date": "2025-06-06T19:53:59.999Z",
+        "cholesterol": 44.39,
+        "glucose": 34.17,
+        "hemoglobin_a1c": 136.99
+      },
+      {
+        "date": "2025-06-07T13:38:00.000Z",
+        "cholesterol": 32.91,
+        "glucose": 64.19,
+        "hemoglobin_a1c": 21.09
+      }
+    ],
+    "47": [
+      {
+        "date": "2025-06-08T14:54:59.999Z",
+        "cholesterol": 233.48,
+        "glucose": 47.31,
+        "hemoglobin_a1c": 102.15
+      },
+      {
+        "date": "2025-06-10T06:42:00.000Z",
+        "cholesterol": 187.34,
+        "glucose": 98.1,
+        "hemoglobin_a1c": 60.6
+      }
+    ],
+    "48": [
+      {
+        "date": "2025-06-06T23:27:59.999Z",
+        "cholesterol": 152.18,
+        "glucose": 94.22,
+        "hemoglobin_a1c": 107.27
+      },
+      {
+        "date": "2025-06-08T22:37:00.000Z",
+        "cholesterol": 151.26,
+        "glucose": 219.36,
+        "hemoglobin_a1c": 87.95
+      }
+    ],
+    "49": [
+      {
+        "date": "2025-06-09T09:10:00.000Z",
+        "cholesterol": 170.1,
+        "glucose": 239.94,
+        "hemoglobin_a1c": 20.03
+      },
+      {
+        "date": "2025-06-09T21:31:00.000Z",
+        "cholesterol": 73.05,
+        "glucose": 64.62,
+        "hemoglobin_a1c": 232.71
+      }
+    ],
+    "50": [
+      {
+        "date": "2025-06-09T19:23:00.000Z",
+        "cholesterol": 221.46,
+        "glucose": 211.54,
+        "hemoglobin_a1c": 108.74
+      },
+      {
+        "date": "2025-06-10T18:32:59.999Z",
+        "cholesterol": 157.04,
+        "glucose": 194.83,
+        "hemoglobin_a1c": 67.32
+      }
+    ]
+  }
+}

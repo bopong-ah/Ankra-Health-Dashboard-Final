@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.card-title {
+  @apply text-sm font-semibold text-gray-900;
+}
+
+.card-description {
+  @apply text-xs text-gray-600;
+}
+
+.card-subtitle {
+  @apply text-xs text-gray-500;
+}
+
+.nav-tab {
+  @apply flex items-center gap-2 px-3 py-3 rounded-lg font-medium transition-all whitespace-nowrap;
+}
+
+.nav-tab-active {
+  @apply bg-blue-600 text-white shadow-sm;
+}
+
+.nav-tab-inactive {
+  @apply text-gray-600 hover:bg-gray-50 hover:text-gray-900;
+}
+
+.action-button-sm {
+  @apply w-5 h-5 rounded-full flex items-center justify-center;
+}
+
+.action-button-md {
+  @apply w-8 h-8 rounded-lg flex items-center justify-center transition-all;
+}
+
+.icon-sm {
+  @apply w-3 h-3;
+}
+
+.icon-md {
+  @apply w-4 h-4;
+}
+
+.section-header {
+  @apply text-lg font-semibold text-gray-900 mb-4;
+}

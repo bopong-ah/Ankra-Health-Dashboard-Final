@@ -1,0 +1,18 @@
+{
+  "/": "pages/index.js",
+  "/_app": "pages/_app.js",
+  "/_document": "pages/_document.js",
+  "/_error": "pages/_error.js",
+  "/api/biometrics/panels": "pages/api/biometrics/panels.js",
+  "/api/employee/biomarkers": "pages/api/employee/biomarkers.js",
+  "/api/employee/health-overview": "pages/api/employee/health-overview.js",
+  "/api/employer/employees": "pages/api/employer/employees.js",
+  "/api/employer/engagement-breakdown": "pages/api/employer/engagement-breakdown.js",
+  "/api/employer/health-categories-detailed": "pages/api/employer/health-categories-detailed.js",
+  "/api/employer/health-overview": "pages/api/employer/health-overview.js",
+  "/api/employer/health-score-trend": "pages/api/employer/health-score-trend.js",
+  "/api/employer/metrics": "pages/api/employer/metrics.js",
+  "/employee/dashboard": "pages/employee/dashboard.js",
+  "/employer/dashboard": "pages/employer/dashboard.js",
+  "/employer/employees": "pages/employer/employees.js"
+}
